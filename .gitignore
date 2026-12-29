@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+*.tfplan
+crash.log
+
+# Build files
+build/
+*.zip
+
+# Secrets
+.env
+*.pem
