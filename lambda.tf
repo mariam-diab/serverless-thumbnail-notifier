@@ -39,4 +39,11 @@ resource "aws_lambda_function" "thumbnail" {
       SNS_TOPIC_ARN    = aws_sns_topic.notifications.arn
     }
   }
+
+  lifecycle {
+    ignore_changes = [
+      filename,
+      source_code_hash,
+    ]
+  }
 }
